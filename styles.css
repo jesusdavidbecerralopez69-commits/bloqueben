@@ -1,0 +1,59 @@
+
+body {
+    background-color: #e0f2fe;
+    margin: 0;
+    padding: 20px;
+}
+
+section {
+    margin: 20px auto;
+    max-width: 500px;
+    padding: 20px;
+    border-radius: 12px;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: white;
+    transition: all 2s ease; 
+}
+
+section:hover {
+    transform: scale(1.06);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15); 
+    filter: brightness(1.05); 
+}
+
+.kitchen {
+    background-color: #fdf2f2;
+    border: 2px solid #f87171;
+}
+.kitchen__title { color: #b91c1c; }
+.kitchen__item { color: #7f1d1d; border-bottom: 1px dashed #f87171; }
+
+.bedroom {
+    background-color: #f0f9ff;
+    border: 2px solid #38bdf8;
+}
+.bedroom__title { color: #0369a1; }
+.bedroom__item { color: #0c4a6e; padding: 5px; }
+
+.bedroom__item--big {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1c4ed7;
+}
+
+.livingroom {
+    background-color: #f0fdf4;
+    border: 2px solid #c0c0c0;
+}
+.livingroom__title { color: #4ca46d; }
+.livingroom__item { color: #000000; padding: 5px; }
+
+.livingroom__item--new {
+    background-color: #448f5e;
+    color: white; 
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
